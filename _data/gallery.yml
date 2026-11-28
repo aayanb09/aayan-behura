@@ -5,7 +5,128 @@
 # - file: /assets/img/gallery/ai-club-session.jpg
 #   alt: Short description of the photo for screen readers
 #   caption: AI Club, bi-weekly session
- - file: /assets/img/gallery/aiClubMeeting.jpeg
-   alt: AI Club Meeting in Room 126
-   caption: AI Club, bi-weekly session
+
+- file: /assets/img/gallery/first day of elementary.png
+  alt: First day of elementary school
+  caption: My first day of elementary school
+
+- file: /assets/img/gallery/aiClubMeeting.jpeg
+  alt: AI Club Meeting in Room 126
+  caption: AI Club, bi-weekly session
+
+- file: /assets/img/gallery/ai_teaching.png
+  alt: Teaching an AI Club session while pointing to a presentation slide
+  caption: Leading a lesson during an AI Club meeting
+
+- file: /assets/img/gallery/alvin_poster_feedingcomo.png
+  alt: Standing beside a poster advertising an upcoming food drive at Rock Bridge High School
+  caption: Promoting an upcoming food drive at Rock Bridge High School in support of Feeding COMO
+
+- file: /assets/img/gallery/cell_seg.png
+  alt: Microscopy image of cells alongside the corresponding computer-generated segmentation output, with individual cells highlighted
+  caption: Cell segmentation results from a computer vision model
+
+- file: /assets/img/gallery/chicken.png
+  alt: Thermal image of a chicken with a manually annotated circle identifying the ocular region
+  caption: Manual ocular region annotation for thermal imaging analysis in poultry
+
+- file: /assets/img/gallery/cobra_output.png
+  alt: Sample output from COBRA, a call analysis tool
+  caption: Example output from the COBRA call analysis platform
+
+- file: /assets/img/gallery/cto.png
+  alt: Standing with a teammate and U.S. Chief Technology Officer Michael Kratsios in the White House Rose Garden
+  caption: Meeting U.S. Chief Technology Officer Michael Kratsios during the Presidential AI Challenge
+
+- file: /assets/img/gallery/extemp_showcase.png
+  alt: Delivering an extemporaneous speaking presentation on stage
+  caption: Competing in extemporaneous speaking
+
+- file: /assets/img/gallery/facialDetection.png
+  alt: Facial image annotated with detected landmarks alongside an emotion classification output
+  caption: Facial landmark detection and emotion classification using computer vision
+
+- file: /assets/img/gallery/feedingcomo_assemblyline.png
+  alt: Working alongside volunteers on an assembly line preparing food packages for Feeding COMO
+  caption: Preparing food packages for community distribution with Feeding COMO
+
+- file: /assets/img/gallery/food_bank_website.png
+  alt: Working on a computer at the food bank
+  caption: Supporting Feeding COMO through website development
+
+- file: /assets/img/gallery/four_outside_foodbank.png
+  alt: Standing with three fellow volunteers outside the food bank after a volunteer shift
+  caption: With fellow volunteers after a shift at Feeding COMO
+
+- file: /assets/img/gallery/big_four_msa.PNG
+  alt: Posing with three fellow students at the Missouri Scholars Academy
+  caption: With fellow scholars at the Missouri Scholars Academy
+
+- file: /assets/img/gallery/house.png
+  alt: House where I stayed during the Missouri Scholars Academy
+  caption: My house at the Missouri Scholars Academy
+
+- file: /assets/img/gallery/senior speech.PNG
+  alt: Delivering a duo speech alongside a partner at the annual debate senior banquet
+  caption: Performing a duo speech at our annual debate senior banquet
+
+- file: /assets/img/gallery/ilc.PNG
+  alt: Posing with fellow members of my freshman house team at an international competition in Houston
+  caption: Competing with my freshman house team at the HOSA International Leadership Conference
+
+- file: /assets/img/gallery/ladue.png
+  alt: Receiving the results of my first debate tournament on stage
+  caption: Winning my first debate tournament at Ladue
+
+- file: /assets/img/gallery/running.png
+  alt: Competing in a running race
+  caption: Racing in a running competition
+
+- file: /assets/img/gallery/swimming.png
+  alt: Swimming in the ocean
+  caption: Swimming in the ocean during a trip
+
+- file: /assets/img/gallery/nature.png
+  alt: Exploring a natural landscape in the Wisconsin Dells
+  caption: Exploring the natural scenery of the Wisconsin Dells
+
+- file: /assets/img/gallery/scioly.png
+  alt: Receiving an award in a team event at a Science Olympiad competition
+  caption: Recognized for a duo event at a Science Olympiad competition
+
+- file: /assets/img/gallery/ingredient_output.png
+  alt: Example output showing ingredients identified and classified by a computer vision model
+  caption: Ingredient classification results from a computer vision model
+
+- file: /assets/img/gallery/jc_PF_nikhil.PNG
+  alt: Participating in a Public Forum debate round with my partner
+  caption: Competing in Public Forum debate
+
+- file: /assets/img/gallery/main_event.PNG
+  alt: Volunteering at Feeding COMO's annual community event in a local park
+  caption: Supporting Feeding COMO's annual community food distribution event
+
+- file: /assets/img/gallery/presentingToReps.PNG
+  alt: Presenting our police technology project to lawmakers at the U.S. Capitol
+  caption: Presenting our public safety technology work to lawmakers on Capitol Hill
+
+- file: /assets/img/gallery/prezai_inauditorium.PNG
+  alt: Standing with two teammates at the Presidential AI Challenge in Washington, D.C.
+  caption: Representing our team at the Presidential AI Challenge in Washington, D.C.
+
+- file: /assets/img/gallery/state_award.PNG
+  alt: Receiving a state-level award for extemporaneous speaking
+  caption: Recognized for extemporaneous speaking at the Missouri Speech and Debate State Tournament
+
+- file: /assets/img/gallery/summer_market_volunteering.PNG
+  alt: Volunteering alongside five other people at a food bank
+  caption: Volunteering with the Feeding COMO team
+
+- file: /assets/img/gallery/waffle-pancake-truce.PNG
+  alt: Shaking hands with the president of the Pancake Club
+  caption: Establishing the Breakfast Club following the Waffle-Pancake Club truce
+
+- file: /assets/img/gallery/last_first_day.PNG
+  alt: First day of my senior year of high school
+  caption: My last first day of school
 []
