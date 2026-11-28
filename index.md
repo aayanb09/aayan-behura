@@ -48,7 +48,13 @@ Behura, A. "An AI-enabled radiometric ocular thermography framework for monitori
 
 ## Writing
 
-Commentary on AI adoption in public education, *Columbia Missourian*. An essay on the ethics of brain-computer interfaces, *Medium*.
+## Writing
+
+**The Potential for Artificial Intelligence in Healthcare: Abstract Prospects or The Future of Medicine?** Review paper, *Curieux Academic Journal*, December 2025 (Part 2, Issue 57), p. 573. [[full issue (PDF)](https://www.curieuxacademicjournal.com/_files/ugd/99711c_4d45a46ef96c489b99166ca8fe873727.pdf#page=573)]
+
+**A student's viewpoint on AI adaptation in Columbia Public Schools.** Letter to the editor, *Columbia Missourian*, September 2, 2025. [[read](https://www.columbiamissourian.com/opinion/letters_to_the_editor/a-students-viewpoint-on-ai-adaptation-in-columbia-public-schools/article_d6f53d92-9edc-4611-9050-7647c4068994.html)]
+
+**Neuralink: A Precursor for the Ethical and Societal Implications of Modern-Day Neuroscience.** *Medium*. [[read](https://medium.com/@behaayan/neuralink-a-precursor-for-the-ethical-and-societal-implications-of-modern-day-neuroscience-f30381c23ada)]
 
 ## Awards and honors
 
