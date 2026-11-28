@@ -52,7 +52,7 @@ Behura, A. "An AI-enabled radiometric ocular thermography framework for monitori
 
 **A student's viewpoint on AI adaptation in Columbia Public Schools.** Letter to the editor, *Columbia Missourian*, September 2, 2025. [[read](https://www.columbiamissourian.com/opinion/letters_to_the_editor/a-students-viewpoint-on-ai-adaptation-in-columbia-public-schools/article_d6f53d92-9edc-4611-9050-7647c4068994.html)]
 
-**Neuralink: A Precursor for the Ethical and Societal Implications of Modern-Day Neuroscience.** *Medium*. [[read](https://medium.com/@behaayan/neuralink-a-precursor-for-the-ethical-and-societal-implications-of-modern-day-neuroscience-f30381c23ada)]
+**Neuralink: A Precursor for the Ethical and Societal Implications of Modern-Day Neuroscience.** *Medium*, Janurary 20, 2026. [[read](https://medium.com/@behaayan/neuralink-a-precursor-for-the-ethical-and-societal-implications-of-modern-day-neuroscience-f30381c23ada)]
 
 ## Awards and honors
 
