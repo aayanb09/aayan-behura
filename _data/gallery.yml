@@ -24,7 +24,7 @@
 
 - file: /assets/img/gallery/cell_seg.png
   alt: Microscopy image of cells alongside the corresponding computer-generated segmentation output, with individual cells highlighted
-  caption: Cell segmentation results from a computer vision model
+  caption: Sample cell segmentation results 
 
 - file: /assets/img/gallery/chicken.png
   alt: Thermal image of a chicken with a manually annotated circle identifying the ocular region
@@ -32,7 +32,7 @@
 
 - file: /assets/img/gallery/cobra_output.png
   alt: Sample output from COBRA, a call analysis tool
-  caption: Example output from the COBRA call analysis platform
+  caption: Example analytics for 911 call data 
 
 - file: /assets/img/gallery/cto.png
   alt: Standing with a teammate and U.S. Chief Technology Officer Michael Kratsios in the White House Rose Garden
@@ -40,7 +40,7 @@
 
 - file: /assets/img/gallery/extemp_showcase.png
   alt: Delivering an extemporaneous speaking presentation on stage
-  caption: Competing in extemporaneous speaking
+  caption: Delivering in extemporaneous speech
 
 - file: /assets/img/gallery/facialDetection.png
   alt: Facial image annotated with detected landmarks alongside an emotion classification output
@@ -52,7 +52,7 @@
 
 - file: /assets/img/gallery/food_bank_website.png
   alt: Working on a computer at the food bank
-  caption: Supporting Feeding COMO through website development
+  caption: Working at the Food Bank on website updates
 
 - file: /assets/img/gallery/four_outside_foodbank.png
   alt: Standing with three fellow volunteers outside the food bank after a volunteer shift
@@ -72,15 +72,15 @@
 
 - file: /assets/img/gallery/ilc.PNG
   alt: Posing with fellow members of my freshman house team at an international competition in Houston
-  caption: Competing with my freshman house team at the HOSA International Leadership Conference
+  caption: Competing at the HOSA International Leadership Conference
 
 - file: /assets/img/gallery/ladue.png
   alt: Receiving the results of my first debate tournament on stage
-  caption: Winning my first debate tournament at Ladue
+  caption: Winning my first debate tournament
 
 - file: /assets/img/gallery/running.png
   alt: Competing in a running race
-  caption: Racing in a running competition
+  caption: Racing in a 5K
 
 - file: /assets/img/gallery/swimming.png
   alt: Swimming in the ocean
@@ -96,7 +96,7 @@
 
 - file: /assets/img/gallery/ingredient_output.png
   alt: Example output showing ingredients identified and classified by a computer vision model
-  caption: Ingredient classification results from a computer vision model
+  caption: Sample ingredient classification results 
 
 - file: /assets/img/gallery/jc_PF_nikhil.PNG
   alt: Participating in a Public Forum debate round with my partner
@@ -112,7 +112,7 @@
 
 - file: /assets/img/gallery/prezai_inauditorium.PNG
   alt: Standing with two teammates at the Presidential AI Challenge in Washington, D.C.
-  caption: Representing our team at the Presidential AI Challenge in Washington, D.C.
+  caption: Attending the Presidential AI Challenge National Finals in Washington, D.C.
 
 - file: /assets/img/gallery/state_award.PNG
   alt: Receiving a state-level award for extemporaneous speaking
@@ -120,11 +120,11 @@
 
 - file: /assets/img/gallery/summer_market_volunteering.PNG
   alt: Volunteering alongside five other people at a food bank
-  caption: Volunteering with the Feeding COMO team
+  caption: Volunteering at the Food Bank Market
 
 - file: /assets/img/gallery/waffle-pancake-truce.PNG
   alt: Shaking hands with the president of the Pancake Club
-  caption: Establishing the Breakfast Club following the Waffle-Pancake Club truce
+  caption: The official Waffle-Pancake Club truce
 
 - file: /assets/img/gallery/last_first_day.PNG
   alt: First day of my senior year of high school
