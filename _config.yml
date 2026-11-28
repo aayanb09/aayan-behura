@@ -1,0 +1,19 @@
+remote_theme: yaoyao-liu/minimal-light
+plugins:
+  - jekyll-remote-theme
+
+title: Aayan Behura
+position: High School Student Researcher
+affiliation: Rock Bridge High School, Columbia, Missouri
+email: behaayan (at) gmail.com
+
+keywords: Aayan Behura, computer vision, machine learning, bioinformatics, AI for public safety
+description: Aayan Behura is a high school student in Columbia, Missouri who builds machine learning tools for health, agriculture, and public safety.
+
+avatar: ./assets/img/avatar.png
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon-dark.png
+
+enable_footnote: true
+auto_dark_mode: true
+font: "Serif"

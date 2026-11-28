@@ -1,0 +1,8 @@
+# Photo gallery. The Gallery section appears on the site once this list has entries.
+# 1. Put the image in assets/img/gallery/
+# 2. Add an entry like the one below (remove the leading "#"), then commit.
+#
+# - file: /assets/img/gallery/ai-club-session.jpg
+#   alt: Short description of the photo for screen readers
+#   caption: AI Club, bi-weekly session
+[]
