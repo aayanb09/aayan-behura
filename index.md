@@ -20,7 +20,7 @@ Developed and evaluated a segmentation and tracking pipeline for time-lapse cell
 ## Projects
 
 **AI tools for the Columbia Police Department** · grades 11–12
-Worked with the mayor and assistant police chief to identify technology gaps, then built three AI tools for department health and efficiency. Presented them to leaders of 8 departments in 7 states, including the U.S. Capitol Police and NYPD, and published guidance for law enforcement in *Police1*.
+With two teammates, worked with the assistant police chief to identify technology gaps, then built three AI tools: Lens (video analysis), Cobra (911 call analysis), and ReportGenie (automated report writing). Presented them to leaders of 8 departments in 7 states, including the U.S. Capitol Police and NYPD, and published [guidance for law enforcement in *Police1*](https://www.police1.com/leadership-institute/what-3-high-school-students-learned-building-ai-tools-for-police). Featured by [KOMU 8 (state championship)](https://www.komu.com/news/midmissourinews/three-columbia-students-win-state-ai-championship-for-technology-that-could-help-cpd/article_aa7e4502-31c0-43a1-bf56-4cf48d31b431.html), [KOMU 8 (national finalists)](https://www.komu.com/news/midmissourinews/columbia-students-named-national-ai-championship-finalists-for-tools-for-police/article_2b614b82-3310-4241-ac76-0bdfd8961eb6.html), and the [*Columbia Daily Tribune*](https://www.columbiatribune.com/story/news/education/2026/06/17/columbia-students-finalists-presidential-ai-challenge/90570044007/).
 
 **AI-based ocular thermography for poultry** · Independent project
 Designed a computer vision and thermal-imaging system for automated, non-contact heat-stress and welfare monitoring, built for multi-bird monitoring and mobile deployment. U.S. Patent Application No. 64/232,871. Sole author.
@@ -28,13 +28,13 @@ Behura, A. "An AI-enabled radiometric ocular thermography framework for monitori
 
 ## Leadership and service
 
-**AI Club (founder and co-president).** Started Rock Bridge's first AI club: about 20 members, bi-weekly sessions, and hands-on projects, including a tool for diabetic patients that won the AI Equity Project's Overall Impact & Commitment to Bettering AI Award. Built with Dr. Niraj Arora, Dr. Idethia Harvey, and Dr. Muhammad Waqar Salam.
+**AI Club (founder and co-president).** Started Rock Bridge's first AI club: about 20 members, bi-weekly sessions, and hands-on projects, including a tool for diabetic patients as part of the [AI Equity Project's](https://www.theaiequityproject.org/chapters#:~:text=ROCK%20BRIDGE%20HIGH%20SCHOOL) Overall Impact & Commitment to Bettering AI Award. Collaborated with Dr. Niraj Arora, Dr. Idethia Harvey, and Dr. Muhammad Waqar Salam.
 
 **Speech and Debate (chairman).** Public Forum Debate Chair; taught 45+ students and led evidence collection for about 13 tournaments.
 
-**Food Bank for Central & Northeast Missouri.** Updated the website to make resources easier to find and built a recipe tool based on dietary needs and resource access (featured by KRCG-TV). President of Feeding CoMo, a volunteering club of about 20.
+**Food Bank for Central & Northeast Missouri.** Updated the website to make resources easier to find and built a recipe tool based on dietary needs and resource access ([featured by KRCG-TV](https://krcgtv.com/features/krcg-cares-together-against-hunger/food-bank-youth-program-inspires-next-generation-of-leaders)). President of Feeding CoMo, a volunteering club of about 20.
 
-**Schoolhouse.world tutoring.** Top 5% tutor; 150+ SAT, math, and CS sessions for 123 learners in 17 countries. As Dialogues club president, facilitated 25 conversations on societal issues.
+**Schoolhouse.world tutoring.** Top 5% tutor; 150+ SAT, math, and CS sessions for 123 learners in 17 countries. As Dialogues club president, facilitated 25 conversations on societal issues. [[tutor portfolio, with student feedback](https://schoolhouse.world/portfolio/b7b73a1f-abc4-471a-9ff1-3db206d1f823?limitFeedback=44)]
 
 **Science Olympiad (chairman).** Competed on the A-team all four years and helped compile study resources/grade tests.
 
