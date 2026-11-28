@@ -10,7 +10,7 @@ I'm a high school student in Columbia, Missouri (class of 2027) who builds machi
 Lead researcher. Built a new image dataset and a deep learning model that identifies multiple ingredients in a food image. First author.
 Behura, A., et al. "Integrating Computer Vision and Deep Learning in Nutrition: A Novel Model for Multi-Label Ingredient Classification." *Oxford Journal of Student Scholarship*, vol. 12, no. 7, Oct. 2026. [[journal](https://www.oxfordjss.org/oct-2026-vol-12-issue-7/integrating-computer-vision-and-deep-learning-in-nutrition-a-novel-model-for-multi-label-ingredient-classification)] [[preprint](https://doi.org/10.20944/preprints202604.1480.v1)]
 
-**Mammary gland location and litter size in mammals** · University of Missouri, Division of Animal Sciences (Dr. Susanta Behura's lab)
+**Mammary gland location and litter size in mammals** · University of Missouri, Dept. of Animal Sciences (Dr. Susanta Behura's lab)
 Used a comparative genomics pipeline across 23 mammalian species to test whether mammary gland patterning and litter size evolved through shared protein sequence changes. Proteins linked to litter size were significantly enriched among those linked to mammary gland patterning, but carried distinct substitutions for each trait, which points to repeated changes in common molecular targets. First author; poster at the 34th ISMB conference.
 Behura, A., Manoharan, R., and Behura, S. K. "Co-occurring Amino Acid Substitutions Reveal Shared Evolutionary Links between Mammary Gland Location and Litter Size in Mammals." *Journal of Evolutionary Biology*, voag128, 2026 (advance article). [[journal](https://doi.org/10.1093/jeb/voag128)] [[preprint](https://www.biorxiv.org/content/10.64898/2026.01.25.701627v1)]
 
