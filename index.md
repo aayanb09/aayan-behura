@@ -38,8 +38,6 @@ Behura, A. "An AI-enabled radiometric ocular thermography framework for monitori
 
 **Science Olympiad (chairman).** Competed on the A-team all four years and helped compile study resources/grade tests.
 
-**Also:** Model United Nations president; Missouri Boys State (elected Circuit Court clerk, later appointed Supreme Court clerk); Waffle Club co-founder (now Breakfast Club).
-
 **Model United Nations (president).** Taught 20+ students speech writing & argumentation skills as VP; currently leading search for a new sponsor to revive team after previous coach departed
 
 **Missouri Boys State.** Sponsored by American Legion Post 202 to attend a week-long civic leadership program. Served as an attorney, was elected Circuit Court clerk, and was later appointed Supreme Court clerk.
