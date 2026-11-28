@@ -68,7 +68,7 @@ Behura, A. "An AI-enabled radiometric ocular thermography framework for monitori
 
 <div class="gallery">
 {% for p in photos %}
-<figure><img src="{{ p.file | relative_url }}" alt="{{ p.alt }}" loading="lazy"><figcaption>{{ p.caption }}</figcaption></figure>
+<figure><a href="{{ p.file | relative_url }}"><img src="{{ p.file | relative_url }}" alt="{{ p.alt }}" loading="lazy"></a><figcaption>{{ p.caption }}</figcaption></figure>
 {% endfor %}
 </div>
 {% endif %}
