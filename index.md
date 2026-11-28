@@ -19,10 +19,10 @@ Developed and evaluated a segmentation and tracking pipeline for time-lapse cell
 
 ## Projects
 
-**AI tools for the Columbia Police Department** · grades 11–12
+**AI tools for the Columbia Police Department** · 
 With two teammates, worked with the assistant police chief to identify technology gaps, then built three AI tools: LENS (video analysis), COBRA (911 call analysis), and ReportGenie (automated report writing). Presented them to leaders of 8 departments in 7 states, including the U.S. Capitol Police and NYPD, and published [guidance for law enforcement in *Police1*](https://www.police1.com/leadership-institute/what-3-high-school-students-learned-building-ai-tools-for-police). Featured by [*KOMU 8* (state championship)](https://www.komu.com/news/midmissourinews/three-columbia-students-win-state-ai-championship-for-technology-that-could-help-cpd/article_aa7e4502-31c0-43a1-bf56-4cf48d31b431.html), [*KOMU 8* (national finalists)](https://www.komu.com/news/midmissourinews/columbia-students-named-national-ai-championship-finalists-for-tools-for-police/article_2b614b82-3310-4241-ac76-0bdfd8961eb6.html), and the [*Columbia Daily Tribune*](https://www.columbiatribune.com/story/news/education/2026/06/17/columbia-students-finalists-presidential-ai-challenge/90570044007/).
 
-**AI-based ocular thermography for poultry** · Independent project
+**AI-based ocular thermography for poultry** · 
 Designed a computer vision and thermal-imaging system for automated, non-contact heat-stress and welfare monitoring, built for multi-bird monitoring and mobile deployment. U.S. Patent Application No. 64/232,871. Sole author.
 Behura, A. "An AI-enabled radiometric ocular thermography framework for monitoring heat vulnerability and welfare in poultry." Under review, *Engineering Applications of Artificial Intelligence*. [[preprint](https://doi.org/10.21203/rs.3.rs-11013455/v1)]
 
