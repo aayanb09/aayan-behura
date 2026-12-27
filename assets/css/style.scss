@@ -2,6 +2,21 @@
 ---
 @import "{{ site.theme }}";
 
+.image.avatar {
+  width: 8em;
+  height: 8em;
+  overflow: hidden;
+}
+
+.image.avatar img {
+  width: 100% !important;
+  height: 100% !important;
+  padding: 0 !important;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
 .gallery figure { margin: 0; }
 .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
