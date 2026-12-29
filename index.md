@@ -28,7 +28,7 @@ Behura, A. "An AI-enabled radiometric ocular thermography framework for monitori
 
 ## Leadership and service
 
-**AI Club (founder and co-president).** Started Rock Bridge's first AI club (about 20 members). Led bi-weekly sessions and hands-on projects, including a tool for diabetic patients that won the [AI Equity Project's](https://www.theaiequityproject.org/chapters#:~:text=ROCK%20BRIDGE%20HIGH%20SCHOOL) Overall Impact & Commitment to Bettering AI Award. See the [Instagram post](https://www.instagram.com/p/DUi6G0bjkYA/?dmpr=dDE5NzA3MWg2NjFx) for more about the award. Collaborated with Dr. Niraj Arora, Dr. Idethia Harvey, and Dr. Muhammad Waqar Salam.
+**AI Club (founder and co-president).** Started Rock Bridge's first AI club (about 20 members). Led bi-weekly sessions and hands-on projects, including a tool for diabetic patients that won the [AI Equity Project's](https://www.theaiequityproject.org/chapters#:~:text=ROCK%20BRIDGE%20HIGH%20SCHOOL) Overall Impact & Commitment to Bettering AI Award. See [this Instagram post](https://www.instagram.com/p/DUi6G0bjkYA/?dmpr=dDE5NzA3MWg2NjFx) for more about the award. Collaborated with Dr. Niraj Arora, Dr. Idethia Harvey, and Dr. Muhammad Waqar Salam.
 
 **Speech and Debate (chairman).** Public Forum Debate Chair. Taught 45+ students and led evidence collection for about 13 tournaments.
 
